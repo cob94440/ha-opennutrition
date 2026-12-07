@@ -1,0 +1,22 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connecter openNutrition",
+        "description": "Entrez l'URL de votre serveur openNutrition et un code d'appairage (8 caractères, depuis Réglages → Tes données → Applications connectées) ou un token API personnel (on_...).",
+        "data": {
+          "profile_name": "Nom du profil (ex. Chris, Sara)",
+          "base_url": "URL du serveur openNutrition",
+          "credential": "Code d'appairage ou Token API (on_...)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Impossible de joindre le serveur openNutrition.",
+      "invalid_auth": "Code d'appairage expiré/invalide ou token refusé."
+    },
+    "abort": {
+      "already_configured": "Ce profil openNutrition est déjà configuré."
+    }
+  }
+}
